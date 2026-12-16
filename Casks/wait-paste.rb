@@ -1,6 +1,6 @@
 cask "wait-paste" do
-  version "0.1.12"
-  sha256 "79fb5a18549ffca59670f110b3b452c43a736d39a211b1f03dfd0ee3f7aca19b"
+  version "0.1.13"
+  sha256 "de13546b10afe02c061b17b91af318413b45403946d783a3930b48e5abcd21e8"
 
   url "https://github.com/bobber205/wait-paste/releases/download/v#{version}/WaitPaste.dmg"
   name "WaitPaste"
